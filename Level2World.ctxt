@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Level2World
+comment1.params=
+comment1.target=Level2World()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ spawnTrash()
+comment4.params=
+comment4.target=void\ updateTimer()
+comment5.params=points
+comment5.target=void\ updateScore(int)
+comment6.params=
+comment6.target=void\ handleFeedback()
+comment7.params=text\ color
+comment7.target=void\ showFeedback(java.lang.String,\ greenfoot.Color)
+numComments=8

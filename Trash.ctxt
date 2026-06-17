@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Trash
+comment0.text=\n\ Write\ a\ description\ of\ class\ Trash\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=imageName\ recycleType
+comment1.target=Trash(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ fall()
+comment4.params=player
+comment4.target=void\ followPlayer(Player)
+comment5.params=carried
+comment5.target=void\ setCarried(boolean)
+comment6.params=
+comment6.target=java.lang.String\ getRecycleType()
+numComments=7
